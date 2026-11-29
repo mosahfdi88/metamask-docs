@@ -1,3 +1,6 @@
+<img width="838" height="396" alt="1000053145" src="https://github.com/user-attachments/assets/e22b017e-f681-43c3-9fd7-4d63ae1506b5" />
+<img width="735" height="491" alt="1000053144" src="https://github.com/user-attachments/assets/357acc2f-541c-4b9d-8529-5c16fc1ce95b" />
+<img width="1024" height="1024" alt="1000053165" src="https://github.com/user-attachments/assets/8913d262-bcde-445f-9fae-03e16efea26f" />
 ---
 description: Get started quickly with the MetaMask Smart Accounts
 sidebar_label: Smart account quickstart
